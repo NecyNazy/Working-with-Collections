@@ -59,7 +59,7 @@ public class Main {
         studentProfile.put(5,"Wisdom");
 
         System.out.println(studentProfile);
-        
+
          studentProfile.entrySet().removeIf(mapIterator -> mapIterator.getKey() == 2);
         System.out.println("Key 2 removed: " + studentProfile);
 
